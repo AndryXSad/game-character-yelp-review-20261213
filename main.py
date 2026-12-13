@@ -14,7 +14,8 @@ builds toward.
 import os
 from pathlib import Path
 
-# The review itself: 138 characters, within the 199-character gate.
+# The review itself: one star, one skipped cutscene, one punchline.
+# It runs 138 characters, comfortably within the 199-character gate.
 REVIEW = (
     "★☆☆☆☆ He skipped the cutscene where my mother died, then asked "
     "why I'm 'suddenly sad' and who the villain is. "
